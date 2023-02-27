@@ -1,4 +1,4 @@
-[[https://github.com/robwebset/script.videoextras/raw/master/icon.png]]
+[[https://github.com/AMoo-Miki/script.videoextras/raw/main/icon.png]]
 
 == Introduction ==
 VideoExtras is an addon to allow you to store, list and play the "extras" for a given Movie or TV Series. (i.e. The extras that often come on DVD's or Blu-Rays)
